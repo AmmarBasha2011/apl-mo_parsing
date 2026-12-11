@@ -1,0 +1,20 @@
+{
+  "name": "mo_parsing",
+  "package": "mo-parsing",
+  "version": "1.0.0",
+  "title": "مكتبة mo_parsing للغة APL",
+  "description": "مكتبة mo_parsing للغة APL. كلمات عربية للغة APL تلف حزمة mo_parsing.",
+  "entry": "mo_parsing_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mo-parsing"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mo_parsing"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mo_parsing"
+}
